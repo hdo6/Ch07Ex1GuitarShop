@@ -1,0 +1,19 @@
+﻿@{
+    ViewData["Title"] = "ContactUs";
+}
+@model Dictionary<string, string>
+
+<h1>Contact Us</h1>
+
+<p>Here's how you can reach us:</p>
+
+@* Add the HTML table below the <p> tag *@
+<table class="table">
+    @foreach (var item in Model)
+    {
+        <tr>
+            <td>@item.Key</td>
+            <td>@item.Value</td>
+        </tr>
+    }
+</table>
